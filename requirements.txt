@@ -1,0 +1,7 @@
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.8
+pytest>=8.0
+# training/train_perception.py only:
+torch>=2.1
+torchvision>=0.16

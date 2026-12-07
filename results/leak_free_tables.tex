@@ -1,0 +1,127 @@
+% ===== TABLE 2 (replace body) =====
+Model & AUC & ECE (\%) & NLL & Brier \\ \hline
+\hl{CNN (raw, $T=1$)} & \hl{0.7776} & \hl{2.60} & \hl{0.5621} & \hl{0.1887} \\
+\hl{CNN (calibrated, $T=1.056$)} & \hl{0.7776} & \hl{2.73} & \hl{0.5614} & \hl{0.1887} \\
+\hl{LSTM (raw, $T=1$)} & \hl{0.5058} & \hl{1.66} & \hl{0.6811} & \hl{0.2440} \\
+\hl{LSTM (calibrated, $T=1.027$)} & \hl{0.5058} & \hl{1.41} & \hl{0.6809} & \hl{0.2439} \\
+\hl{Fused (raw, $T=1$)} & \hl{0.7776} & \hl{8.18} & \hl{0.5810} & \hl{0.1974} \\
+\hl{Fused (calibrated, $T=0.612$)} & \hl{0.7776} & \hl{4.87} & \hl{0.5676} & \hl{0.1918} \\
+
+% ===== TABLE 3: utilized capacity (Pd = 1.0) =====
+\hl{Centralized} & \hl{AoI-based} & \hl{2.000 $\pm$ 0.000} \\
+ & \hl{PA Open-loop} & \hl{2.000 $\pm$ 0.000} \\
+ & \hl{PA Closed-loop} & \hl{2.000 $\pm$ 0.000} \\
+\hline
+\hl{Distributed} & \hl{AoII-based} & \hl{1.005 $\pm$ 0.007} \\
+ & \hl{PA Open-loop} & \hl{1.429 $\pm$ 0.031} \\
+ & \hl{PA Closed-loop} & \hl{1.517 $\pm$ 0.013} \\
+\hline
+
+% ===== TABLE 4: median tracking error (m), surrogate; last column Pr{err<=5 m} =====
+\hl{Centralized} & \hl{AoI-based} & \hl{1.0} & \hl{21.479 $\pm$ 6.163} & \hl{0.232} \\
+ & \hl{AoI-based} & \hl{0.9} & \hl{27.350 $\pm$ 5.717} & \hl{0.127} \\
+ & \hl{PA Open-loop} & \hl{1.0} & \hl{10.375 $\pm$ 5.129} & \hl{0.528} \\
+ & \hl{PA Open-loop} & \hl{0.9} & \hl{12.736 $\pm$ 5.450} & \hl{0.485} \\
+ & \hl{PA Closed-loop} & \hl{1.0} & \hl{2.524 $\pm$ 1.660} & \hl{0.733} \\
+ & \hl{PA Closed-loop} & \hl{0.9} & \hl{3.559 $\pm$ 2.731} & \hl{0.691} \\
+ & \hl{AoI+FB} & \hl{1.0} & \hl{1.402 $\pm$ 0.284} & \hl{0.946} \\
+ & \hl{AoI+FB} & \hl{0.9} & \hl{2.260 $\pm$ 1.337} & \hl{0.879} \\
+ & \hl{SNR-based OL} & \hl{1.0} & \hl{13.488 $\pm$ 6.064} & \hl{0.501} \\
+ & \hl{SNR-based OL} & \hl{0.9} & \hl{15.482 $\pm$ 6.313} & \hl{0.481} \\
+ & \hl{SNR-based CL} & \hl{1.0} & \hl{6.627 $\pm$ 4.235} & \hl{0.578} \\
+ & \hl{SNR-based CL} & \hl{0.9} & \hl{6.969 $\pm$ 4.314} & \hl{0.570} \\
+\hline
+\hl{Distributed} & \hl{AoII-based} & \hl{1.0} & \hl{32.297 $\pm$ 4.937} & \hl{0.226} \\
+ & \hl{AoII-based} & \hl{0.9} & \hl{36.268 $\pm$ 4.739} & \hl{0.164} \\
+ & \hl{PA Open-loop} & \hl{1.0} & \hl{19.614 $\pm$ 6.354} & \hl{0.408} \\
+ & \hl{PA Open-loop} & \hl{0.9} & \hl{25.662 $\pm$ 6.397} & \hl{0.329} \\
+ & \hl{PA Closed-loop} & \hl{1.0} & \hl{8.043 $\pm$ 4.541} & \hl{0.549} \\
+ & \hl{PA Closed-loop} & \hl{0.9} & \hl{12.990 $\pm$ 5.690} & \hl{0.477} \\
+ & \hl{AoII+FB} & \hl{1.0} & \hl{21.907 $\pm$ 5.222} & \hl{0.303} \\
+ & \hl{AoII+FB} & \hl{0.9} & \hl{26.730 $\pm$ 4.928} & \hl{0.232} \\
+ & \hl{SNR-based OL} & \hl{1.0} & \hl{22.536 $\pm$ 6.566} & \hl{0.393} \\
+ & \hl{SNR-based OL} & \hl{0.9} & \hl{28.585 $\pm$ 6.386} & \hl{0.320} \\
+ & \hl{SNR-based CL} & \hl{1.0} & \hl{14.881 $\pm$ 6.147} & \hl{0.477} \\
+ & \hl{SNR-based CL} & \hl{0.9} & \hl{16.929 $\pm$ 6.101} & \hl{0.447} \\
+\hline
+
+% ===== TABLE 6: steady-state mean AoI (s), Pd = 1.0 =====
+\hl{Centralized} & \hl{AoI-based} & \hl{1.823 $\pm$ 1.270} \\
+ & \hl{PA Open-loop} & \hl{1.811 $\pm$ 1.257} \\
+ & \hl{PA Closed-loop} & \hl{1.336 $\pm$ 1.274} \\
+\hline
+\hl{Distributed} & \hl{AoII-based} & \hl{4.161 $\pm$ 1.265} \\
+ & \hl{PA Open-loop} & \hl{2.674 $\pm$ 1.242} \\
+ & \hl{PA Closed-loop} & \hl{1.882 $\pm$ 1.269} \\
+\hline
+
+% ===== TABLE 10: Kalman filter, median error (m); last column Pr{err<=10 m} =====
+\hl{Centralized} & \hl{AoI-based} & \hl{1.0} & \hl{6.68 $\pm$ 0.55} & \hl{0.729} \\
+ & \hl{AoI-based} & \hl{0.9} & \hl{6.91 $\pm$ 0.54} & \hl{0.708} \\
+ & \hl{PA Open-loop} & \hl{1.0} & \hl{5.93 $\pm$ 0.53} & \hl{0.736} \\
+ & \hl{PA Open-loop} & \hl{0.9} & \hl{6.18 $\pm$ 0.54} & \hl{0.715} \\
+ & \hl{PA Closed-loop} & \hl{1.0} & \hl{4.25 $\pm$ 0.28} & \hl{0.885} \\
+ & \hl{PA Closed-loop} & \hl{0.9} & \hl{4.39 $\pm$ 0.33} & \hl{0.874} \\
+ & \hl{AoI+FB} & \hl{1.0} & \hl{4.30 $\pm$ 0.26} & \hl{0.922} \\
+ & \hl{AoI+FB} & \hl{0.9} & \hl{4.43 $\pm$ 0.29} & \hl{0.913} \\
+ & \hl{SNR-based OL} & \hl{1.0} & \hl{5.95 $\pm$ 0.58} & \hl{0.707} \\
+ & \hl{SNR-based OL} & \hl{0.9} & \hl{6.17 $\pm$ 0.58} & \hl{0.691} \\
+ & \hl{SNR-based CL} & \hl{1.0} & \hl{4.04 $\pm$ 0.30} & \hl{0.852} \\
+ & \hl{SNR-based CL} & \hl{0.9} & \hl{4.13 $\pm$ 0.31} & \hl{0.842} \\
+\hline
+\hl{Distributed} & \hl{AoII-based} & \hl{1.0} & \hl{8.77 $\pm$ 0.88} & \hl{0.559} \\
+ & \hl{AoII-based} & \hl{0.9} & \hl{9.46 $\pm$ 1.07} & \hl{0.535} \\
+ & \hl{PA Open-loop} & \hl{1.0} & \hl{6.97 $\pm$ 0.72} & \hl{0.655} \\
+ & \hl{PA Open-loop} & \hl{0.9} & \hl{7.57 $\pm$ 0.75} & \hl{0.622} \\
+ & \hl{PA Closed-loop} & \hl{1.0} & \hl{5.18 $\pm$ 0.42} & \hl{0.797} \\
+ & \hl{PA Closed-loop} & \hl{0.9} & \hl{5.63 $\pm$ 0.60} & \hl{0.758} \\
+ & \hl{AoII+FB} & \hl{1.0} & \hl{6.94 $\pm$ 0.67} & \hl{0.658} \\
+ & \hl{AoII+FB} & \hl{0.9} & \hl{7.29 $\pm$ 0.67} & \hl{0.636} \\
+ & \hl{SNR-based OL} & \hl{1.0} & \hl{7.44 $\pm$ 0.87} & \hl{0.623} \\
+ & \hl{SNR-based OL} & \hl{0.9} & \hl{8.26 $\pm$ 0.93} & \hl{0.581} \\
+ & \hl{SNR-based CL} & \hl{1.0} & \hl{5.48 $\pm$ 0.48} & \hl{0.738} \\
+ & \hl{SNR-based CL} & \hl{0.9} & \hl{5.95 $\pm$ 0.56} & \hl{0.709} \\
+\hline
+
+% ===== TABLE 5: reduction (%) by PA Closed-loop vs age-based; cent / dist =====
+\hl{$C=1$} & \hl{47.1} & \hl{15.6} & \hl{41.7} & \hl{11.7} & \hl{44.8} & \hl{10.0} \\
+\hl{$C=2$} & \hl{87.8} & \hl{76.2} & \hl{88.9} & \hl{76.9} & \hl{88.2} & \hl{75.1} \\
+\hl{$C=3$} & \hl{47.4} & \hl{91.4} & \hl{37.3} & \hl{91.6} & \hl{59.2} & \hl{90.3} \\
+\hl{$C=4$} & \hl{12.0} & \hl{84.8} & \hl{11.1} & \hl{86.1} & \hl{11.5} & \hl{86.3} \\
+
+% ===== TABLE 7: treatment ablation; columns: cent open | cent closed | dist open | dist closed =====
+\hl{Fused (calibrated)} & \hl{10.38 $\pm$ 5.13} & \hl{2.52 $\pm$ 1.66} & \hl{19.61 $\pm$ 6.35} & \hl{8.04 $\pm$ 4.54} \\
+\hl{CNN only} & \hl{10.03 $\pm$ 5.03} & \hl{2.75 $\pm$ 2.17} & \hl{21.16 $\pm$ 6.44} & \hl{10.82 $\pm$ 5.07} \\
+\hl{LSTM only} & \hl{21.48 $\pm$ 6.12} & \hl{1.52 $\pm$ 0.40} & \hl{29.28 $\pm$ 6.82} & \hl{15.46 $\pm$ 6.51} \\
+\hl{Shuffled (AUC = 0.5)} & \hl{14.45 $\pm$ 5.44} & \hl{3.46 $\pm$ 2.74} & \hl{27.38 $\pm$ 5.82} & \hl{16.46 $\pm$ 5.92} \\
+\hl{Removed ($\kappa=1$)} & \hl{21.48 $\pm$ 6.16} & \hl{1.64 $\pm$ 0.54} & \hl{32.30 $\pm$ 4.94} & \hl{24.49 $\pm$ 5.47} \\
+
+% ===== TABLE 8: calibration of scheduled reports =====
+\hl{Offline test split} & \hl{--} & \hl{0.421} & \hl{4.87} & \hl{0.778} \\
+\hl{Centralized} & \hl{PA Open-loop} & \hl{0.388} & \hl{8.00} & \hl{0.762} \\
+\hl{Centralized} & \hl{PA Closed-loop} & \hl{0.534} & \hl{5.44} & \hl{0.755} \\
+\hl{Distributed} & \hl{PA Open-loop} & \hl{0.413} & \hl{4.62} & \hl{0.765} \\
+\hl{Distributed} & \hl{PA Closed-loop} & \hl{0.512} & \hl{5.15} & \hl{0.765} \\
+
+% ===== TABLE 9: sensitivity; columns AoI | FB | PA-CL (cent) | AoII | FB | PA-CL (dist) =====
+\hl{Nominal} & \hl{21.48} & \hl{1.64} & \hl{2.52} & \hl{32.30} & \hl{24.49} & \hl{8.04} \\
+\hline
+\hl{$g_{\mathrm{CV}}$ $=$ 1.005} & \hl{7.36} & \hl{1.16} & \hl{1.23} & \hl{20.30} & \hl{14.00} & \hl{4.04} \\
+\hl{$g_{\mathrm{CV}}$ $=$ 1.03} & \hl{38.57} & \hl{10.02} & \hl{6.42} & \hl{44.82} & \hl{40.15} & \hl{18.78} \\
+\hl{$g_{\mathrm{CT}}$ $=$ 1.05} & \hl{5.94} & \hl{1.15} & \hl{1.17} & \hl{18.60} & \hl{12.56} & \hl{3.61} \\
+\hl{$g_{\mathrm{CT}}$ $=$ 1.15} & \hl{35.67} & \hl{10.37} & \hl{6.88} & \hl{44.23} & \hl{39.68} & \hl{19.04} \\
+\hl{Update factor $k$ $=$ 0.25} & \hl{48.06} & \hl{39.61} & \hl{25.66} & \hl{50.00} & \hl{49.59} & \hl{42.45} \\
+\hl{Update factor $k$ $=$ 0.65} & \hl{1.59} & \hl{1.18} & \hl{1.18} & \hl{10.28} & \hl{6.76} & \hl{1.94} \\
+\hl{Error floor (m) $=$ 0.1} & \hl{21.01} & \hl{0.53} & \hl{1.48} & \hl{31.38} & \hl{22.81} & \hl{7.04} \\
+\hl{Error floor (m) $=$ 0.5} & \hl{21.19} & \hl{1.02} & \hl{1.93} & \hl{31.88} & \hl{23.75} & \hl{7.45} \\
+\hl{Error floor (m) $=$ 2} & \hl{22.04} & \hl{2.90} & \hl{3.70} & \hl{33.10} & \hl{25.88} & \hl{9.36} \\
+\hl{Error ceiling (m) $=$ 25} & \hl{11.72} & \hl{1.60} & \hl{2.07} & \hl{17.35} & \hl{13.68} & \hl{5.06} \\
+\hl{Error ceiling (m) $=$ 100} & \hl{39.11} & \hl{1.64} & \hl{2.92} & \hl{59.96} & \hl{44.17} & \hl{13.21} \\
+\hl{Max.\ gain $G$ (dB) $=$ 0} & \hl{--} & \hl{21.48} & \hl{10.38} & \hl{--} & \hl{31.47} & \hl{19.40} \\
+\hl{Max.\ gain $G$ (dB) $=$ 2} & \hl{--} & \hl{9.32} & \hl{6.28} & \hl{--} & \hl{28.68} & \hl{14.54} \\
+\hl{Max.\ gain $G$ (dB) $=$ 6} & \hl{--} & \hl{1.15} & \hl{1.19} & \hl{--} & \hl{20.94} & \hl{3.45} \\
+\hl{Max.\ gain $G$ (dB) $=$ 8} & \hl{--} & \hl{1.12} & \hl{1.13} & \hl{--} & \hl{17.82} & \hl{2.02} \\
+\hl{$\eta$ $=$ 0.3} & \hl{--} & \hl{5.08} & \hl{4.68} & \hl{--} & \hl{27.87} & \hl{14.16} \\
+\hl{$\eta$ $=$ 0.9} & \hl{--} & \hl{1.27} & \hl{1.94} & \hl{--} & \hl{22.15} & \hl{5.88} \\
+\hl{$\beta$ $=$ 0.05} & \hl{--} & \hl{1.28} & \hl{1.30} & \hl{--} & \hl{13.63} & \hl{4.30} \\
+\hl{$\beta$ $=$ 0.5} & \hl{--} & \hl{1.66} & \hl{3.39} & \hl{--} & \hl{29.05} & \hl{10.85} \\
